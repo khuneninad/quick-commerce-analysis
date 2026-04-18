@@ -1,2 +1,25 @@
-# quick-commerce-analysis
-I built an end-to-end data analysis pipeline where I cleaned raw order data using Python, engineered features like delivery time and peak hours, stored it in MySQL, and used SQL to extract KPIs. Finally, I built a Power BI dashboard to visualize insights that helped identify delivery delays.
+# Quick Commerce Operations Analysis
+
+## Problem Statement
+Analyze delivery performance and identify delay factors.
+
+## Tech Stack
+- Python (Pandas)
+- SQL (MySQL)
+- Power BI
+
+## Workflow
+1. Data Cleaning
+2. Feature Engineering
+3. SQL Analysis
+4. Dashboard
+
+## Key Insights
+- Peak hours increase delivery time by 25%
+- Long-distance orders cause major delays
+
+## How to Run
+1. Install requirements
+2. Run cleaning script
+3. Load into MySQL
+4. Open Power BI file
